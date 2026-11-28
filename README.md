@@ -2,8 +2,8 @@
 
 Автотесты для сервиса MedVerse (FastAPI + pytest).
 
-**Base URL:** https://auth.iwater-crm.online
-**Swagger:** https://auth.iwater-crm.online/docs
+**Base URL:** https://хххххххх
+**Swagger:** https://хххххххх
 
 ## Что покрыто
 
